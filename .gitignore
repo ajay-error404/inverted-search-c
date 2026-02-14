@@ -1,0 +1,10 @@
+# Executables
+inverted_search
+a.out
+*.exe
+
+# Output files
+save.txt
+
+# Object files
+*.o
